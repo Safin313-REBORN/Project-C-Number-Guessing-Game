@@ -15,7 +15,7 @@
 
 <br/>
 
-<a href="https://github.com/Safin313-stack/Project-C-Number-Guessing-Game/blob/main/(PROJECT)_Number_guessing_game.c">
+<a href="https://github.com/Safin313-REBORN/Project-C-Number-Guessing-Game/blob/main/(PROJECT)_Number_guessing_game.c">
   <img src="https://img.shields.io/badge/-%F0%9F%92%BB%20%20VIEW%20SOURCE%20%20%E2%86%92-0a2a0a?style=for-the-badge&logoColor=39ff14" alt="View Source" height="42"/>
 </a>
 
@@ -204,9 +204,9 @@ C Developer · Front-end Developer · KGCoding
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Safin313--stack-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Safin313-stack)
+[![GitHub](https://img.shields.io/badge/GitHub-Safin313--stack-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Safin313-REBORN)
 &nbsp;
-[![Source Code](https://img.shields.io/badge/Source%20Code-View%20File-0a2a0a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Safin313-stack/Project-C-Number-Guessing-Game/blob/main/(PROJECT)_Number_guessing_game.c)
+[![Source Code](https://img.shields.io/badge/Source%20Code-View%20File-0a2a0a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Safin313-REBORN/Project-C-Number-Guessing-Game/blob/main/(PROJECT)_Number_guessing_game.c)
 
 <br/>
 

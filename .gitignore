@@ -1,0 +1,10 @@
+# Compiled binaries
+number_guessing_game
+a.out
+*.out
+*.exe
+*.o
+
+# OS & editor
+.DS_Store
+.vscode/
